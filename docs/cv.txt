@@ -1,0 +1,40 @@
+CURRICULUM VITAE
+
+NAME
+[Your full name]
+
+CONTACT
+Email: [your.email@example.com]
+Phone: [Your phone number]
+Location: [City, Country]
+Portfolio or LinkedIn: [URL]
+
+PROFESSIONAL SUMMARY
+[Write a brief summary of your experience, strengths, and career goals.]
+
+WORK EXPERIENCE
+[Job title] | [Company] | [Month Year - Month Year]
+- [Describe a responsibility or accomplishment.]
+- [Describe a responsibility or accomplishment, including measurable results where possible.]
+
+[Job title] | [Company] | [Month Year - Month Year]
+- [Describe a responsibility or accomplishment.]
+- [Describe a responsibility or accomplishment.]
+
+EDUCATION
+[Degree or qualification] | [Institution] | [Graduation year]
+
+SKILLS
+- [Skill]
+- [Skill]
+- [Skill]
+
+CERTIFICATIONS
+- [Certification] | [Issuing organization] | [Year]
+
+PROJECTS
+[Project name] | [Year]
+- [Briefly describe the project, your contribution, and its outcome.]
+
+LANGUAGES
+- [Language] - [Proficiency]
